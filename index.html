@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Защита. Картинки можно брать со своего сайта и по https-ссылкам из интернета -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Прайс-лист</title>
+    <meta name="description" content="Прайс-лист косметологии: уход, аппаратная и инъекционная косметология, контурная пластика, эпиляция, трихология, коррекция фигуры">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-inner">
+            <img class="logo" src="logo.svg" alt="" width="92" height="92">
+            <p class="eyebrow">Прайс-лист</p>
+            <h1 data-name>Beauty Studio</h1>
+            <p class="tagline" data-tagline></p>
+            <p class="intro" data-intro></p>
+            <a class="btn" data-book href="#" target="_blank" rel="noopener noreferrer"><span>Записаться</span></a>
+        </div>
+    </header>
+
+    <main class="list" id="list"></main>
+
+    <footer class="footer">
+        <p class="warning" data-warning></p>
+        <p data-note></p>
+        <p data-license></p>
+        <p>© <span data-name>Beauty Studio</span></p>
+    </footer>
+
+    <a class="book-float" data-book href="#" target="_blank" rel="noopener noreferrer"><span>Записаться</span></a>
+
+    <!-- Сначала данные прайса, потом логика -->
+    <script src="price.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
