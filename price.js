@@ -49,7 +49,7 @@ const PRICE = [
     },
     {
         id: "devices", icon: "device",
-        title: "Аппаратная и лазерная косметология",
+        title: "ГАШИШ ICE-O-LATOR 49% - THC DUBAI CHOCOLATE ",
         text:  "Лифтинг и обновление кожи без инъекций.",
         photos: ["", "", ""],
         items: [
