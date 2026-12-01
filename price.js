@@ -51,7 +51,7 @@ const PRICE = [
     {
         id: "devices", icon: "device",
         title: "ГАШИШ ICE-O-LATOR 49% - THC DUBAI CHOCOLATE ",
-        text:  "Качественный импорт.",
+        text:  "Качественный импорт",
         photos: ["", "", ""],
         items: [
             { name: "1г",       note: "", price: 6000 },
