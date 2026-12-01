@@ -44,39 +44,47 @@ const PRICE = [
             { name: "5г",       note: "", price: 15000 },
             { name: "10г",         note: "", price: 25000 },
             { name: "20г",         note: "", price: 40000 },
-            { name: "50г",  note: "", price: 75000 }
+            { name: "50г",         note: "", price: 75000 },
+            { name: "100г",  note: "", price: 120000 }
         ]
     },
     {
         id: "devices", icon: "device",
         title: "ГАШИШ ICE-O-LATOR 49% - THC DUBAI CHOCOLATE ",
-        text:  "Лифтинг и обновление кожи без инъекций.",
+        text:  "Качественный импорт.",
         photos: ["", "", ""],
         items: [
-            { name: "SMAS-лифтинг",       note: "", price: 20000 },
-            { name: "RF-лифтинг",         note: "", price: 5000 },
-            { name: "Лазерная шлифовка",  note: "", price: 10000 }
+            { name: "1г",       note: "", price: 6000 },
+            { name: "2г",         note: "", price: 10500 },
+            { name: "3г",       note: "", price: 12000 },
+            { name: "5г",       note: "", price: 17500 },
+            { name: "10г",       note: "", price: 30000 },
+            { name: "20г",       note: "", price: 50000 },
+            { name: "50г",  note: "", price: 100000 }
         ]
     },
     {
         id: "injections", icon: "syringe",
-        title: "Инъекционная косметология",
-        text:  "Глубокое увлажнение и восстановление кожи изнутри.",
+        title: "Мёд",
+        text:  "МЕТАДОН - ИМПОРТ ТЯГА - ТОЛЬКО ДЛЯ ОПЫТНЫХ",
         photos: ["", "", ""],
         items: [
-            { name: "Мезотерапия",        note: "", price: 2000 },
-            { name: "Биоревитализация",   note: "", price: 6000 },
-            { name: "Редермализация",     note: "", price: 10000 }
+            { name: "05г",        note: "", price: 8000 },
+            { name: "1г",   note: "", price: 14000 },
+           { name: "2г",        note: "", price: 24000 },
+           { name: "5г",        note: "", price: 50000 },
+           { name: "10г",        note: "", price: 80000 },
+            { name: "20г",     note: "", price: 130000 }
         ]
     },
     {
         id: "contour", icon: "lips",
-        title: "Контурная пластика и ботулинотерапия",
-        text:  "Объём, симметрия и разглаживание мимических морщин.",
+        title: "Золото",
+        text:  "585 проба",
         photos: ["", "", ""],
         items: [
-            { name: "Контурная пластика губ",            note: "1 мл", price: 13000 },
-            { name: "Коррекция носогубных складок",      note: "1 мл", price: 14000 },
+            { name: "1г",            note: "", price: 10000 },
+           { name: "2г",      note: "", price: 18000 },
             { name: "Ботулинотерапия",                   note: "",     price: 6500 }
         ]
     },
