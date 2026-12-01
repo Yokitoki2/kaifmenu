@@ -85,6 +85,7 @@ const PRICE = [
         items: [
             { name: "1г",            note: "", price: 10000 },
            { name: "2г",      note: "", price: 18000 },
+           { name: "от 10 г", note: "", price: 5000, unit: "/г" },
             { name: "Ботулинотерапия",                   note: "",     price: 6500 }
         ]
     },
