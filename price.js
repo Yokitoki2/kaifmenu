@@ -36,14 +36,15 @@ const SETTINGS = {
 const PRICE = [
     {
         id: "care", icon: "care",
-        title: "Эстетический и базовый уход",
-        text:  "Очищение, увлажнение и тонус кожи — основа ухода.",
+        title: "ПРЕМИУМ ШИШКИ (Import California) x 35% THC",
+        text:  "Pink Goo (Пинк Гу) — мощный индико-доминантный гибрид (примерно 80% индики и 20% сативы)",
         photos: ["", "", ""],
         items: [
-            { name: "Чистки лица",   note: "", price: 2000 },
-            { name: "Пилинги",       note: "", price: 3000 },
-            { name: "Маски",         note: "", price: 5000 },
-            { name: "Массажи лица",  note: "", price: 3000 }
+            { name: "2г",   note: "", price: 8000 },
+            { name: "5г",       note: "", price: 15000 },
+            { name: "10г",         note: "", price: 25000 },
+            { name: "20г",         note: "", price: 40000 },
+            { name: "50г",  note: "", price: 75000 }
         ]
     },
     {
