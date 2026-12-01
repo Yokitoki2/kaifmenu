@@ -120,7 +120,7 @@
                 if (it.note) left.appendChild(el("span", "row-note", it.note));
                 li.appendChild(left);
                 li.appendChild(el("span", "dots"));
-                li.appendChild(el("span", "row-price", fmt(it.price)));
+                li.appendChild(el("span", "row-price", fmt(it.price) + (it.unit || "")));
                 ul.appendChild(li);
             });
             sec.appendChild(ul);
