@@ -82,7 +82,7 @@ const PRICE = [
     {
         id: "contour", icon: "lips",
         title: "A-PVP SHARK 100% ОЧИСТКИ",
-        text:  "новые цвета",
+        text:  "Новые цвета",
         photos: ["", "", ""],
         items: [
            { name: "1г",        note: "", price: 7000 },
@@ -97,7 +97,7 @@ const PRICE = [
     {
         id: "collagen", icon: "drop",
         title: "МЕФЕДРОН ROLEX VHQ+ ИМПОРТ",
-        text:  "Чистейший кристалл.",
+        text:  "Чистейший кристалл",
         photos: ["", "", ""],
         items: [
            { name: "1г",        note: "", price: 7000 },
@@ -127,7 +127,7 @@ const PRICE = [
     {
         id: "hair", icon: "hair",
         title: "OXYDOLOR - 80mg - ОПИАТ",
-        text:  "половину или четверть на человека - под заказ",
+        text:  "Половину или четверть на человека - под заказ",
         photos: ["", "", ""],
         items: [
             { name: "2 шт",       note: "", price: 14000 },
