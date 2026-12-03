@@ -152,9 +152,9 @@ const PRICE = [
     },
     {
         id: "usd", icon: "spark", currency: "$",
-        title: "Реагент для спайса, курительной смеси JVH-18 - под заказ",
-        text:  "Прямой родственник оригинальной формулы",
-        photos: ["r4fsd.webp"],
+        title: "РЕАГЕНТ для спайса, курительной смеси JVH-18 - под заказ",
+        text:  "Оригинальная формула",
+        photos: ["r4fsd.webp", "r5ffd.webp"],
         items: [
             { name: "2 г", note: "", price: 100 },
             { name: "5 г", note: "", price: 235 },
