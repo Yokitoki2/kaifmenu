@@ -42,10 +42,10 @@ const PRICE = [
         items: [
             { name: "2г",   note: "", price: 8000 },
             { name: "5г",       note: "", price: 15000 },
-            { name: "10г",         note: "", price: 25000 },
-            { name: "20г",         note: "", price: 40000 },
-            { name: "50г",         note: "", price: 75000 },
-            { name: "100г",  note: "", price: 120000 }
+            { name: "от 10 г", note: "", price: 2600, unit: "/г" },
+            { name: "от 20 г", note: "", price: 2200, unit: "/г" },
+            { name: "от 50 г", note: "", price: 1900, unit: "/г" },
+            { name: "от 100 г", note: "", price: 1600, unit: "/г" }
         ]
     },
     {
@@ -57,10 +57,11 @@ const PRICE = [
             { name: "1г",       note: "", price: 6000 },
             { name: "2г",         note: "", price: 10500 },
             { name: "3г",       note: "", price: 12000 },
-            { name: "5г",       note: "", price: 17500 },
-            { name: "10г",       note: "", price: 30000 },
-            { name: "20г",       note: "", price: 50000 },
-            { name: "50г",  note: "", price: 100000 }
+            { name: "от 5 г", note: "", price: 3500, unit: "/г" },
+            { name: "от 10 г", note: "", price: 3000, unit: "/г" },
+            { name: "от 20 г", note: "", price: 2600, unit: "/г" },
+            { name: "от 50 г", note: "", price: 2200, unit: "/г" },
+            { name: "от 100 г", note: "", price: 1900, unit: "/г" }
         ]
     },
     {
@@ -70,67 +71,83 @@ const PRICE = [
         photos: ["", "", ""],
         items: [
             { name: "05г",        note: "", price: 8000 },
-            { name: "1г",   note: "", price: 14000 },
-           { name: "2г",        note: "", price: 24000 },
-           { name: "5г",        note: "", price: 50000 },
-           { name: "10г",        note: "", price: 80000 },
-            { name: "20г",     note: "", price: 130000 }
+            { name: "1г",        note: "", price: 14000 },
+            { name: "2г",        note: "", price: 24000 },
+            { name: "от 5 г", note: "", price: 10500, unit: "/г" },
+            { name: "от 10 г", note: "", price: 9000, unit: "/г" },
+            { name: "от 20 г", note: "", price: 7800, unit: "/г" },
+            { name: "от 50 г", note: "", price: 6500, unit: "/г" }
         ]
     },
     {
         id: "contour", icon: "lips",
-        title: "Золото",
-        text:  "585 проба",
+        title: "A-PVP SHARK 100% ОЧИСТКИ",
+        text:  "новые цвета",
         photos: ["", "", ""],
         items: [
-            { name: "1г",            note: "", price: 10000 },
-           { name: "2г",      note: "", price: 18000 },
-           { name: "от 10 г", note: "", price: 5000, unit: "/Г" },
-            { name: "Ботулинотерапия",                   note: "",     price: 6500 }
+           { name: "1г",        note: "", price: 7000 },
+           { name: "2г",        note: "", price: 12200 },
+           { name: "3г",        note: "", price: 14000 },
+           { name: "от 5 г",    note: "", price: 4000, unit: "/г" },
+           { name: "от 10 г",   note: "", price: 3500, unit: "/г" },
+           { name: "от 20 г",   note: "", price: 3000, unit: "/г" },
+           { name: "от 50 г",   note: "", price: 2500, unit: "/г" }
         ]
     },
     {
         id: "collagen", icon: "drop",
-        title: "Коллагенотерапия, плазмотерапия и нитевой лифтинг",
-        text:  "Стимуляция собственного коллагена и подтяжка контуров.",
+        title: "МЕФЕДРОН ROLEX VHQ+ ИМПОРТ",
+        text:  "Чистейший кристалл.",
         photos: ["", "", ""],
         items: [
-            { name: "Плазмотерапия",      note: "PRP / плазмолифтинг, 1 пробирка",                price: 4000 },
-            { name: "Коллагенотерапия",   note: "препараты коллагена / полимолочная кислота",      price: 14000 },
-            { name: "Нитевой лифтинг",    note: "мезонити / лифтинговые нити",                     price: 22000 }
+           { name: "1г",        note: "", price: 7000 },
+           { name: "2г",        note: "", price: 12200 },
+           { name: "3г",        note: "", price: 14000 },
+           { name: "от 5 г",    note: "", price: 4100, unit: "/г" },
+           { name: "от 10 г",   note: "", price: 3700, unit: "/г" },
+           { name: "от 20 г",   note: "", price: 3300, unit: "/г" },
+           { name: "от 50 г",   note: "", price: 2900, unit: "/г" }
         ]
     },
     {
         id: "epilation", icon: "spark",
-        title: "Эпиляция и удаление новообразований",
-        text:  "Гладкая кожа и бережное удаление образований.",
+        title: "Д-мет (Dextro methamphetamine)",
+        text:  "Стекло 100% очистки (USA) - под заказ",
         photos: ["", "", ""],
         items: [
-            { name: "Лазерная эпиляция",                         note: "1 зона, например подмышки или бикини", price: 2500 },
-            { name: "Фотоэпиляция / IPL-фотоомоложение",         note: "",                                     price: 6000 },
-            { name: "Удаление доброкачественных новообразований", note: "родинки, папилломы — 1 элемент",       price: 1500 }
+            { name: "05г",        note: "", price: 10500 },
+            { name: "1г",         note: "", price: 18000 },
+            { name: "2г",         note: "", price: 31000 },
+            { name: "от 5 г",     note: "", price: 13500, unit: "/г" },
+            { name: "от 10 г",    note: "", price: 11800, unit: "/г" },
+            { name: "от 20 г",    note: "", price: 10200, unit: "/г" },
+            { name: "от 50 г",    note: "", price: 8800, unit: "/г" }
         ]
     },
     {
         id: "hair", icon: "hair",
-        title: "Трихология и уход за волосами",
-        text:  "Здоровье кожи головы и густота волос.",
+        title: "OXYDOLOR - 80mg - ОПИАТ",
+        text:  "половину или четверть на человека - под заказ",
         photos: ["", "", ""],
         items: [
-            { name: "Мезотерапия волосистой части головы",  note: "",            price: 4000 },
-            { name: "Плазмотерапия кожи головы",            note: "1 пробирка",  price: 4500 },
-            { name: "Консультация трихолога и трихоскопия", note: "",            price: 2500 }
+            { name: "2 шт",       note: "", price: 14000 },
+            { name: "от 5 г",     note: "", price: 6100, unit: "/г" },
+            { name: "от 10 г",    note: "", price: 5300, unit: "/г" },
+            { name: "от 20 г",    note: "", price: 4600, unit: "/г" },
+            { name: "от 50 г",    note: "", price: 4000, unit: "/г" }
         ]
     },
     {
         id: "body", icon: "body",
-        title: "Коррекция фигуры и эстетика тела",
-        text:  "Моделирование силуэта и качество кожи тела.",
+        title: "Гидроморфин (IMPORTED) - СИЛЬНЕЕ МОРФИНА",
+        text:  "Таблетку можно крошить и ставить ВВ, или четверть есть - под заказ",
         photos: ["", "", ""],
         items: [
-            { name: "Аппаратный массаж тела",                     note: "LPG, вакуумно-роликовый или эндосфера", price: 3000 },
-            { name: "Инъекционный липолиз",                       note: "липолитики, 1 флакон / зона",           price: 5500 },
-            { name: "Криолиполиз / аппаратная коррекция объёмов", note: "1 насадка / зона",                      price: 7500 }
+            { name: "2 шт",       note: "", price: 14500 },
+            { name: "от 5 г",     note: "", price: 6300, unit: "/г" },
+            { name: "от 10 г",    note: "", price: 5500, unit: "/г" },
+            { name: "от 20 г",    note: "", price: 4800, unit: "/г" },
+            { name: "от 50 г",    note: "", price: 4200, unit: "/г" }
         ]
     }
 ];
