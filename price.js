@@ -149,5 +149,15 @@ const PRICE = [
             { name: "от 20 г",    note: "", price: 4800, unit: "/г" },
             { name: "от 50 г",    note: "", price: 4200, unit: "/г" }
         ]
+    },
+    {
+        id: "usd", icon: "spark", currency: "$",
+        title: "Название категории",
+        text:  "Короткое описание категории.",
+        photos: ["", "", ""],
+        items: [
+            { name: "Услуга 1", note: "", price: 100 },
+            { name: "Услуга 2", note: "", price: 250 }
+        ]
     }
 ];
