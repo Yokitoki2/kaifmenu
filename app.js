@@ -13,7 +13,7 @@
         body:    `<svg viewBox="0 0 64 64" ${S}><circle cx="32" cy="10" r="5"/><path d="M24 20c2 8 2 14-2 20 4 4 4 10 2 18M40 20c-2 8-2 14 2 20-4 4-4 10-2 18"/><path d="M24 20c5 2 11 2 16 0M28 38h8"/></svg>`
     };
 
-    const fmt = n => (SETTINGS.pricePrefix || "") + Number(n).toLocaleString("ru-RU") + " " + (SETTINGS.currency || "₽");
+        const fmt = (n, cur) => (SETTINGS.pricePrefix || "") + Number(n).toLocaleString("ru-RU") + " " + (cur || SETTINGS.currency || "₽");
     function el(tag, cls, text) {
         const e = document.createElement(tag);
         if (cls) e.className = cls;
@@ -120,7 +120,7 @@
                 if (it.note) left.appendChild(el("span", "row-note", it.note));
                 li.appendChild(left);
                 li.appendChild(el("span", "dots"));
-                li.appendChild(el("span", "row-price", fmt(it.price) + (it.unit || "")));
+                li.appendChild(el("span", "row-price", fmt(it.price, it.currency || cat.currency) + (it.unit || "")));
                 ul.appendChild(li);
             });
             sec.appendChild(ul);
