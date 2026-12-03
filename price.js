@@ -113,7 +113,7 @@ const PRICE = [
         id: "epilation", icon: "spark",
         title: "Д-мет (Dextro methamphetamine)",
         text:  "Стекло 100% очистки (USA) - под заказ",
-        photos: ["", "", ""],
+        photos: ["bepku.webp", "dekf.webp", "depki.webp", "depkj.webp"],
         items: [
             { name: "05г",        note: "", price: 10500 },
             { name: "1г",         note: "", price: 18000 },
