@@ -98,7 +98,7 @@ const PRICE = [
         id: "collagen", icon: "drop",
         title: "МЕФЕДРОН ROLEX VHQ+ ИМПОРТ",
         text:  "Чистейший кристалл",
-        photos: ["", "", ""],
+        photos: ["b9jok.webp", "beph9.webp", "bephe.webp"],
         items: [
            { name: "1г",        note: "", price: 7000 },
            { name: "2г",        note: "", price: 12200 },
