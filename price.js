@@ -141,7 +141,7 @@ const PRICE = [
         id: "body", icon: "body",
         title: "Гидроморфин (IMPORTED) - СИЛЬНЕЕ МОРФИНА",
         text:  "Таблетку можно крошить и ставить ВВ, или четверть есть - под заказ",
-        photos: ["gn4fa.webp", "gn4ff.webp", "gn4fu.webp"],
+        photos: ["gn4fu.webp", "gn4ff.webp", "gn4fa.webp"],
         items: [
             { name: "2 шт",       note: "", price: 14500 },
             { name: "от 5 г",     note: "", price: 6300, unit: "/г" },
