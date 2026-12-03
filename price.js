@@ -38,7 +38,7 @@ const PRICE = [
         id: "care", icon: "care",
         title: "ПРЕМИУМ ШИШКИ (Import California) x 35% THC",
         text:  "Pink Goo (Пинк Гу) — мощный индико-доминантный гибрид (примерно 80% индики и 20% сативы)",
-        photos: ["", "", ""],
+        photos: ["buxna.webp", "buxno.webp", "buxu9.webp", "buxux.webp"],
         items: [
             { name: "2г",   note: "", price: 8000 },
             { name: "5г",       note: "", price: 15000 },
