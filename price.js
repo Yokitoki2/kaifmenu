@@ -40,8 +40,8 @@ const PRICE = [
         text:  "Pink Goo (Пинк Гу) — мощный индико-доминантный гибрид (примерно 80% индики и 20% сативы)",
         photos: ["buxna.webp", "buxno.webp", "buxu9.webp", "buxux.webp"],
         items: [
-            { name: "2г",   note: "", price: 8000 },
-            { name: "5г",       note: "", price: 15000 },
+            { name: "2 г",   note: "", price: 8000 },
+            { name: "5 г",       note: "", price: 15000 },
             { name: "от 10 г", note: "", price: 2600, unit: "/г" },
             { name: "от 20 г", note: "", price: 2200, unit: "/г" },
             { name: "от 50 г", note: "", price: 1900, unit: "/г" },
@@ -54,9 +54,9 @@ const PRICE = [
         text:  "Качественный импорт",
         photos: ["guxu4.webp", "guxuc.webp", "guxue.webp", "guxuf.webp"],
         items: [
-            { name: "1г",       note: "", price: 6000 },
-            { name: "2г",         note: "", price: 10500 },
-            { name: "3г",       note: "", price: 12000 },
+            { name: "1 г",       note: "", price: 6000 },
+            { name: "2 г",         note: "", price: 10500 },
+            { name: "3 г",       note: "", price: 12000 },
             { name: "от 5 г", note: "", price: 3500, unit: "/г" },
             { name: "от 10 г", note: "", price: 3000, unit: "/г" },
             { name: "от 20 г", note: "", price: 2600, unit: "/г" },
@@ -70,9 +70,9 @@ const PRICE = [
         text:  "МЕТАДОН - ИМПОРТ ТЯГА - ТОЛЬКО ДЛЯ ОПЫТНЫХ",
         photos: ["bqrh9.webp", "bqrhm.webp"],
         items: [
-            { name: "05г",        note: "", price: 8000 },
-            { name: "1г",        note: "", price: 14000 },
-            { name: "2г",        note: "", price: 24000 },
+            { name: "05 г",        note: "", price: 8000 },
+            { name: "1 г",        note: "", price: 14000 },
+            { name: "2 г",        note: "", price: 24000 },
             { name: "от 5 г", note: "", price: 10500, unit: "/г" },
             { name: "от 10 г", note: "", price: 9000, unit: "/г" },
             { name: "от 20 г", note: "", price: 7800, unit: "/г" },
@@ -85,9 +85,9 @@ const PRICE = [
         text:  "Новые цвета",
         photos: ["su1ds.webp", "se2ff.webp", "su3dp.webp", "se4hl.webp", "su5db.webp"],
         items: [
-           { name: "1г",        note: "", price: 7000 },
-           { name: "2г",        note: "", price: 12200 },
-           { name: "3г",        note: "", price: 14000 },
+           { name: "1 г",        note: "", price: 7000 },
+           { name: "2 г",        note: "", price: 12200 },
+           { name: "3 г",        note: "", price: 14000 },
            { name: "от 5 г",    note: "", price: 4000, unit: "/г" },
            { name: "от 10 г",   note: "", price: 3500, unit: "/г" },
            { name: "от 20 г",   note: "", price: 3000, unit: "/г" },
@@ -100,9 +100,9 @@ const PRICE = [
         text:  "Чистейший кристалл",
         photos: ["b9jok.webp", "beph9.webp", "bephe.webp"],
         items: [
-           { name: "1г",        note: "", price: 7000 },
-           { name: "2г",        note: "", price: 12200 },
-           { name: "3г",        note: "", price: 14000 },
+           { name: "1 г",        note: "", price: 7000 },
+           { name: "2 г",        note: "", price: 12200 },
+           { name: "3 г",        note: "", price: 14000 },
            { name: "от 5 г",    note: "", price: 4100, unit: "/г" },
            { name: "от 10 г",   note: "", price: 3700, unit: "/г" },
            { name: "от 20 г",   note: "", price: 3300, unit: "/г" },
@@ -111,13 +111,13 @@ const PRICE = [
     },
     {
         id: "epilation", icon: "spark",
-        title: "Д-мет (Dextro methamphetamine)",
+        title: "Д-МЕТ (Dextro methamphetamine)",
         text:  "Стекло 100% очистки (USA) - под заказ",
         photos: ["bepku.webp", "dekf.webp", "depki.webp", "depkj.webp"],
         items: [
-            { name: "05г",        note: "", price: 10500 },
-            { name: "1г",         note: "", price: 18000 },
-            { name: "2г",         note: "", price: 31000 },
+            { name: "05 г",        note: "", price: 10500 },
+            { name: "1 г",         note: "", price: 18000 },
+            { name: "2 г",         note: "", price: 31000 },
             { name: "от 5 г",     note: "", price: 13500, unit: "/г" },
             { name: "от 10 г",    note: "", price: 11800, unit: "/г" },
             { name: "от 20 г",    note: "", price: 10200, unit: "/г" },
@@ -131,10 +131,10 @@ const PRICE = [
         photos: ["bwaa3.webp", "o2aay.webp", "o3aag.webp"],
         items: [
             { name: "2 шт",       note: "", price: 14000 },
-            { name: "от 5 г",     note: "", price: 6100, unit: "/г" },
-            { name: "от 10 г",    note: "", price: 5300, unit: "/г" },
-            { name: "от 20 г",    note: "", price: 4600, unit: "/г" },
-            { name: "от 50 г",    note: "", price: 4000, unit: "/г" }
+            { name: "от 5 шт",     note: "", price: 6100, unit: "/шт" },
+            { name: "от 10 шт",    note: "", price: 5300, unit: "/шт" },
+            { name: "от 20 шт",    note: "", price: 4600, unit: "/шт" },
+            { name: "от 50 шт",    note: "", price: 4000, unit: "/шт" }
         ]
     },
     {
@@ -144,20 +144,22 @@ const PRICE = [
         photos: ["gn4fu.webp", "gn4ff.webp", "gn4fa.webp"],
         items: [
             { name: "2 шт",       note: "", price: 14500 },
-            { name: "от 5 г",     note: "", price: 6300, unit: "/г" },
-            { name: "от 10 г",    note: "", price: 5500, unit: "/г" },
-            { name: "от 20 г",    note: "", price: 4800, unit: "/г" },
-            { name: "от 50 г",    note: "", price: 4200, unit: "/г" }
+            { name: "от 5 шт",     note: "", price: 6300, unit: "/шт" },
+            { name: "от 10 шт",    note: "", price: 5500, unit: "/шт" },
+            { name: "от 20 шт",    note: "", price: 4800, unit: "/шт" },
+            { name: "от 50 шт",    note: "", price: 4200, unit: "/шт" }
         ]
     },
     {
         id: "usd", icon: "spark", currency: "$",
-        title: "Название категории",
-        text:  "Короткое описание категории.",
-        photos: ["", "", ""],
+        title: "Реагент для спайса, курительной смеси JVH-18 - под заказ",
+        text:  "Прямой родственник оригинальной формулы",
+        photos: ["r4fsd"],
         items: [
-            { name: "Услуга 1", note: "", price: 100 },
-            { name: "Услуга 2", note: "", price: 250 }
+            { name: "2 г", note: "", price: 100 },
+            { name: "5 г", note: "", price: 235 },
+            { name: "10 г", note: "", price: 390 },
+            { name: "50 г", note: "", price: 1390 }
         ]
     }
 ];
