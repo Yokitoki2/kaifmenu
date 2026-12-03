@@ -128,7 +128,7 @@ const PRICE = [
         id: "hair", icon: "hair",
         title: "OXYDOLOR - 80mg - ОПИАТ",
         text:  "Половину или четверть на человека - под заказ",
-        photos: ["", "", ""],
+        photos: ["bwaa3.webp", "o2aay.webp", "o3aag.webp"],
         items: [
             { name: "2 шт",       note: "", price: 14000 },
             { name: "от 5 г",     note: "", price: 6100, unit: "/г" },
