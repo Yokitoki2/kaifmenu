@@ -68,7 +68,7 @@ const PRICE = [
         id: "injections", icon: "syringe",
         title: "Мёд",
         text:  "МЕТАДОН - ИМПОРТ ТЯГА - ТОЛЬКО ДЛЯ ОПЫТНЫХ",
-        photos: ["", "", ""],
+        photos: ["bqrh9.webp", "bqrhm.webp"],
         items: [
             { name: "05г",        note: "", price: 8000 },
             { name: "1г",        note: "", price: 14000 },
