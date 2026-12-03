@@ -83,7 +83,7 @@ const PRICE = [
         id: "contour", icon: "lips",
         title: "A-PVP SHARK 100% ОЧИСТКИ",
         text:  "Новые цвета",
-        photos: ["", "", ""],
+        photos: ["su1ds.webp", "se2ff.webp", "su3dp.webp", "se4hl.webp", "su5db.webp"],
         items: [
            { name: "1г",        note: "", price: 7000 },
            { name: "2г",        note: "", price: 12200 },
