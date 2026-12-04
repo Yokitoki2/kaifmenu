@@ -30,7 +30,7 @@ const SETTINGS = {
     bookLink:  "https://t.me/KAIFAMlX",       // ссылка кнопки «Записаться»
     note:      "Курьер, фасовщик, отправщик, склад, повар",
     license:   "Саппорт https://t.me/suppoortk - писать только по поводу работы! ",
-    warning:   "Нужна работа - тебе к нам!"
+    warning:   "Нужна работа? - тебе к нам!"
 };
 
 const PRICE = [
